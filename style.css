@@ -1,0 +1,148 @@
+.header {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    display: flex;
+    background-color: #F5F7FB;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+}
+
+.ullist {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+}
+
+.divinfo {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    height: 60vh;
+    justify-content: space-between;
+    padding-left: 20px;
+}
+
+.divinfo h3 {
+    color: #1E2A78;
+}
+
+.divinfo p {
+    color: #6B7C93;
+}
+
+#img {
+    width: 25vw;
+    height: 60vh;
+    padding-left: 75px;
+}
+
+#btn {
+    background-color: orangered;
+    color: white;
+    width: 7vw;
+    height: 5vh;
+    border-radius: 8px;
+}
+
+#btn2 {
+    color: rgb(0, 0, 0);
+    background-color: white;
+    width: 9vw;
+    height: 5vh;
+    border-radius: 8px;
+}
+
+#btnn {
+    background-color: orangered;
+    color: white;
+    width: 7vw;
+    height: 5vh;
+    border-radius: 8px;
+}
+
+#mono {
+    background-color: white;
+    color: black;
+    width: 8vw;
+    height: 3vh;
+    align-items: center;
+    display: flex;
+    border-radius: 30px;
+    justify-content: center;
+}
+
+#mono h3 {
+    width: 40vw;
+    font-family: monospace;
+    font-size: x-large;
+}
+
+#smallimage {
+    width: 9vw;
+    position: relative;
+    bottom: 18rem;
+    right: 20rem;
+    height: 18vh;
+}
+
+@media (max-width: 880px) {
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        padding-top: 20px;
+        height: 135vh;
+    }
+
+
+
+    #img {
+        width: 50vw;
+        height: 60vh;
+        padding-bottom: 50px;
+
+
+    }
+
+    .divinfo {
+        padding-bottom: 30px;
+    }
+
+    #smallimage {
+        width: 17vw;
+        height: 8vh;
+        position: relative;
+        left: -27rem;
+        top: -20rem;
+        height: 13rem;
+    }
+
+    #mono {
+        width: 18vw;
+    }
+
+    #btn {
+        width: 30vw;
+    }
+
+    #btn2 {
+        width: 30vw;
+    }
+
+    .divbutton {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+    }
+
+}
